@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7e8eb">
+<title>Para Bryana 🩶</title>
+<style>
+:root{--ink:#45343d;--muted:#806b75;--rose:#c58b9c;--deep:#875b70;--paper:#fffaf8;--line:#ead8dc}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at top,#fff8f8,#f2e3e8 70%);color:var(--ink);font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+main{width:min(920px,92%);margin:auto;padding:30px 0 60px}
+section{background:rgba(255,250,248,.91);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,46px);margin:20px 0;box-shadow:0 12px 35px #79536512}
+.hero{text-align:center;min-height:76vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--deep)}
+h1{font-size:clamp(42px,9vw,76px);font-weight:normal;margin:16px 0 8px;color:var(--deep)}
+h2{font-weight:normal;color:var(--deep);font-size:clamp(26px,5vw,36px);margin:0 0 18px;text-align:center}
+p{font-size:17px;line-height:1.8}
+.small{font:13px Arial,sans-serif;color:var(--muted);letter-spacing:.5px}
+button{border:0;background:var(--deep);color:white;padding:13px 23px;border-radius:30px;font-size:15px;cursor:pointer;margin:8px 4px}
+button:hover{background:#6f465a}.outline{background:transparent;color:var(--deep);border:1px solid var(--rose)}
+.envelope{font-size:76px;margin:20px 0;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-9px)}}
+.heart{position:absolute;color:#d9a9b7;opacity:.5;animation:drift 8s linear infinite;pointer-events:none}
+@keyframes drift{from{transform:translateY(30px) rotate(0)}to{transform:translateY(-90vh) rotate(35deg)}}
+.hidden{display:none}
+.counter{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0}
+.unit{background:#f7e9ed;border:1px solid var(--line);border-radius:16px;padding:15px 18px;min-width:85px;text-align:center}
+.unit strong{display:block;font-size:30px;color:var(--deep);font-weight:normal}.unit span{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.quote{text-align:center;font-style:italic;color:var(--deep);font-size:19px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.reason{background:#fbf0f2;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:left;color:var(--ink);width:100%;margin:0}
+.reason b{display:block;color:var(--deep);font: bold 15px Arial,sans-serif;margin-bottom:8px}
+.reason span{display:none;font:15px/1.6 Georgia,serif}.reason.open span{display:block}
+.quizbox{background:#fbf0f2;border-radius:18px;padding:22px;max-width:600px;margin:0 auto}
+#question{font-size:20px;text-align:center;line-height:1.5}
+.answers{display:grid;gap:9px;margin-top:15px}
+.answers button{margin:0;background:#fffaf8;color:var(--deep);border:1px solid var(--line);border-radius:12px}
+.answers button:hover{background:#f0dfe5}
+#feedback{text-align:center;min-height:28px;color:var(--deep);font:14px Arial,sans-serif}
+footer{text-align:center;color:var(--muted);padding:24px 8px;font-style:italic}
+.final{text-align:center;background:linear-gradient(145deg,#fff8f8,#f3e2e8)}
+.final h2{font-size:clamp(28px,6vw,43px)}
+@media(max-width:480px){section{border-radius:18px}.unit{min-width:70px;padding:12px}.unit strong{font-size:25px}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="inicio">
+<div class="eyebrow">Una pequeña sorpresa hecha con cariño</div>
+<div class="envelope">💌</div>
+<h1>Para Bryana</h1>
+<p class="quote">Hay amistades que se vuelven parte de nuestra historia.</p>
+<p class="small">Toca el botón para abrir tu sorpresa</p>
+<button onclick="document.getElementById('bienvenida').scrollIntoView({behavior:'smooth'})">Abrir mi carta ♡</button>
+</section>
+
+<section id="bienvenida">
+<div class="eyebrow" style="text-align:center">Para mi mejor amiga</div>
+<h2>¡Hola, Bryana! 🩶</h2>
+<p>Preparé esto para recordarte lo especial que es nuestra amistad. Aunque estemos a la distancia, hay personas que se sienten cerquita del corazón, y tú eres una de ellas.</p>
+<p class="quote">Tres años de amistad, confianza, risas y recuerdos que siguen creciendo.</p>
+</section>
+
+<section>
+<h2>El tiempo de nuestra amistad</h2>
+<p style="text-align:center">Desde aquel <strong>26 de diciembre de 2023</strong>, nuestra historia sigue sumando momentos.</p>
+<div class="counter" aria-live="polite">
+<div class="unit"><strong id="years">0</strong><span>Años</span></div>
+<div class="unit"><strong id="months">0</strong><span>Meses</span></div>
+<div class="unit"><strong id="days">0</strong><span>Días</span></div>
+</div>
+<p class="small" style="text-align:center" id="totalDays"></p>
+</section>
+
+<section>
+<h2>Unas palabras para ti</h2>
+<p>Hoy cumplimos tres años de esta bonita amistad y no sabes lo feliz que me hace poder decir que tengo una mejor amiga como tú. ❤️ Gracias por cada momento, cada risa, cada consejo, por escucharme y por estar conmigo tanto en los momentos buenos como en los no tan buenos.</p>
+<p>Han sido tres años llenos de recuerdos, locuras, confianza y momentos que siempre voy a llevar en mi corazón. Espero que esta amistad siga creciendo y que nos queden muchísimos años más juntas, compartiendo nuevas experiencias y creando recuerdos inolvidables.</p>
+<p>Quiero que sepas que eres una persona muy especial para mí y que valoro muchísimo tenerte en mi vida. Gracias por ser mi mejor amiga. Te quiero muchísimo y espero que estos sean apenas los primeros tres años de una amistad para toda la vida. 🥹💕</p>
+<p style="text-align:right;color:var(--deep);font-style:italic">Con mucho cariño. 🩶</p>
+</section>
+
+<section>
+<h2>Seis razones por las que eres especial</h2>
+<p class="small" style="text-align:center">Toca cada tarjeta para descubrirla.</p>
+<div class="cards">
+<button class="reason" onclick="this.classList.toggle('open')"><b>Tu forma de ser ♡</b><span>Tienes una manera muy tuya de hacer que los momentos sean especiales.</span></button>
+<button class="reason" onclick="this.classList.toggle('open')"><b>Las risas ♡</b><span>Contigo hasta las cosas más simples terminan siendo recuerdos bonitos.</span></button>
+<button class="reason" onclick="this.classList.toggle('open')"><b>Tu confianza ♡</b><span>Puedo ser yo misma sin tener que fingir nada.</span></button>
+<button class="reason" onclick="this.classList.toggle('open')"><b>Estar ahí ♡</b><span>Tu compañía vale muchísimo, incluso cuando no hacen falta palabras.</span></button>
+<button class="reason" onclick="this.classList.toggle('open')"><b>Nuestros recuerdos ♡</b><span>Estos tres años me han regalado momentos que no cambiaría por nada.</span></button>
+<button class="reason" onclick="this.classList.toggle('open')"><b>Simplemente por ser tú ♡</b><span>No necesito una razón especial para agradecer que estés en mi vida.</span></button>
+</div>
+<p class="quote">Si volviera a comenzar nuestra historia, volvería a elegir tenerte como mi mejor amiga. 🩶</p>
+</section>
+
+<section>
+<h2>¿Qué tanto me conoces?</h2>
+<p class="small" style="text-align:center">A ver cuántas respuestas recuerdas. ♡</p>
+<div class="quizbox">
+<div id="question"></div><div class="answers" id="answers"></div><p id="feedback"></p>
+<div style="text-align:center"><button id="next" class="hidden" onclick="nextQuestion()">Siguiente</button></div>
+</div>
+</section>
+
+<section class="final">
+<div class="envelope" style="font-size:48px">🩶</div>
+<h2>Y antes de terminar...</h2>
+<p>Gracias por estos tres años, por tu lealtad y por ser parte de mi vida. Ojalá nos queden muchísimas historias por compartir, sin importar la distancia.</p>
+<h2>¿Quieres seguir siendo mi mejor amiga?</h2>
+<button onclick="document.getElementById('answerFinal').textContent='¡Entonces que vengan muchos años más de esta amistad! 🥹💕'">Sí, claro que sí 💗</button>
+<p id="answerFinal" class="quote" aria-live="polite"></p>
+</section>
+<footer>Hecho especialmente para ti, Bryana. 🩶</footer>
+</main>
+<script>
+const start = new Date(2023,11,26);
+function updateCounter(){
+ const now=new Date();
+ const totalDays=Math.max(0,Math.floor((now-start)/86400000));
+ const totalMonths=Math.max(0,(now.getFullYear()-start.getFullYear())*12+(now.getMonth()-start.getMonth())-(now.getDate()<start.getDate()?1:0));
+ // Se conserva el "3 años" como cifra de celebración solicitada.
+ // Meses y días muestran los totales transcurridos desde el inicio de la amistad.
+ document.getElementById('years').textContent=3;
+ document.getElementById('months').textContent=totalMonths;
+ document.getElementById('days').textContent=totalDays;
+ document.getElementById('totalDays').textContent=totalDays.toLocaleString('es-CO')+' días de amistad y contando…';
+}
+updateCounter();setInterval(updateCounter,60000);
+const quiz=[
+ {q:'¿Cuál es mi comida favorita?',a:['Pizza','Picada','Hamburguesa'],c:1},
+ {q:'¿Cuál es mi color favorito?',a:['Rosado','Azul','Negro'],c:2},
+ {q:'¿Cuál es mi animal favorito?',a:['Conejo','Gato','Perro'],c:0},
+ {q:'¿Qué me gusta hacer en mi tiempo libre?',a:['Bailar','Leer','Cocinar'],c:1},
+ {q:'¿Cuál es mi mayor sueño?',a:['Viajar por el mundo','Ser una gran profesional','Ser cantante'],c:1},
+ {q:'¿Qué es lo que más valoro en nuestra amistad?',a:['Los regalos','Nuestra lealtad','Las fotos'],c:1}
+];
+let qi=0,score=0,answered=false;
+function renderQuestion(){
+ answered=false;const q=quiz[qi];document.getElementById('question').textContent=(qi+1)+'. '+q.q;
+ const area=document.getElementById('answers');area.innerHTML='';
+ q.a.forEach((a,i)=>{const b=document.createElement('button');b.textContent=a;b.onclick=()=>choose(i);area.appendChild(b)});
+ document.getElementById('feedback').textContent='';document.getElementById('next').classList.add('hidden');
+}
+function choose(i){
+ if(answered)return;answered=true;const q=quiz[qi];
+ if(i===q.c){score++;document.getElementById('feedback').textContent='¡Muy bien! Esa es la respuesta. 🩶';}
+ else{document.getElementById('feedback').textContent='Casi… la respuesta era: '+q.a[q.c]+'. 💗';}
+ [...document.querySelectorAll('#answers button')].forEach(b=>b.disabled=true);
+ document.getElementById('next').textContent=qi===quiz.length-1?'Ver resultado':'Siguiente';
+ document.getElementById('next').classList.remove('hidden');
+}
+function nextQuestion(){
+ if(qi<quiz.length-1){qi++;renderQuestion();}
+ else{document.getElementById('question').textContent='¡Terminaste! Acertaste '+score+' de '+quiz.length+'. 🥹';document.getElementById('answers').innerHTML='';document.getElementById('feedback').textContent='Gracias por jugar y por conocerme tan bien.';document.getElementById('next').classList.add('hidden');}
+}
+renderQuestion();
+</script>
+</body></html>
